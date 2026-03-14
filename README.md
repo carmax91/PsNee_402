@@ -44,6 +44,12 @@ Why I haven't ported "postal" PsNee v8? Simply because JAP bios patching is bugg
 - After that, choose Sketch -> Upload Using Programmer.
 - For the installation, follow the wiring diagrams in the [Install](Install) folder based on your console motherboard.
 
+Changelog:
+- Rev1: First release.
+- Rev3: Newer timing implementation made by the great @kalymos, code now is even smaller and no more ISR timing dipendent!
+  Newer board detection function with added 300ms stabilization delay to filter PU-7/20 power-up noise and sync with PU-22+ oscillating signals.
+  On the Injection function updated WFCK modulation for 7.3/14.6 kHz compatibility
+
 ## Why this modc. is better and different compared to the older oldcrow\mayumi\multimode\onchip\stealth2.x? (extracted part from PsNeev7 readme)
 
 The original code doesn't have a mechanism to turn the injections off. It bases everything on a timer. After power on, it will start sending injections for some time, then turns off. 
