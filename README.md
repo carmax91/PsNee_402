@@ -1,6 +1,8 @@
 # PsNee_402
 PsNee v7 port for the ATtiny402 MCU compatible with all Ps1 boards.
 
+**WARNING:** Updated code is avaiable at [main](https://github.com/Crx91/PsNee_402) branch!
+
 I have some ATtiny402 around so why don't try to port PsNee code on this little 8-pin gem?
 Fully compatible and stealth on **ALL** Ps1 motherboards! There is virtually no noise or degradation of the laser RF signal level 
 because the code injects the SCEX string only when needed.
